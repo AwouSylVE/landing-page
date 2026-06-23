@@ -1,0 +1,171 @@
+body{
+    font-family:"Roboto", "Helvetica", "Arial", sans-serif ;
+    font-size: 18px;
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    margin:0px;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+ul{
+    list-style:none;
+    padding:0px;
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+p{
+    margin:0px;
+}
+
+button{
+    background-color:#3882F6;
+    color:white;
+    border-radius:5px;
+    font-size:18px;
+    padding:5px 30px;
+    border: none;
+}
+
+.header{
+    display:flex;
+    justify-content: space-between;
+    background-color:#1F2937;
+    color:#E5E7EB;
+    padding:50px 150px;
+    gap:20px;
+}
+
+.header-logo{
+    width:100px;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    background-color:#1F2937;
+    color:#E5E7EB;
+    padding:50px 150px 100px;
+    gap:100px;
+    flex-wrap:wrap;
+    justify-content:space-between;
+}
+
+.hero div{
+    display: flex;
+    width:500px;
+    flex-direction:column;
+    align-items:flex-start;
+    gap:10px;
+    flex:1 1 auto;
+}
+
+.ebamp{
+    font-size:48px;
+    color:#F9FAF8;
+    font-weight:900;
+}
+
+.verset-text{
+    color:#E5E7EB;
+    text-align:justify;
+}
+
+.verset{
+    align-self: flex-end;
+}
+
+.hasard-photo{
+    width:600px;
+    flex: 0 1 auto;
+    min-width:0px;
+}
+
+.information{
+    display:flex;
+    flex-direction:column;
+    gap:50px;
+    align-items: center;
+    padding:50px 50px 100px;
+}
+
+.information-title{
+    font-size:36px;
+    color:#1F2937;
+    font-weight:900;
+}
+
+.information div{
+    display:flex;
+    gap:50px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.information div div{
+    display:flex;
+    flex-direction:column;
+    width:300px;
+    text-align: center;
+    gap:10px;
+}
+
+.thor-quote{
+    background-color:#E5E7EB;
+    display:flex;
+    flex-direction:column;
+    padding:100px 200px;
+    gap:20px;
+}
+
+.quote{
+    font-size:36px;
+    font-weight:300;
+    color:#1F2937;
+    font-style: italic;
+}
+
+.author{
+    align-self:flex-end;
+    font-weight: 900;
+}
+
+.sign-up{
+    display:flex;
+    justify-content:space-between;
+    margin:100px 150px;
+    padding:50px 100px;
+    background-color: #3882F6;
+    border-radius:5px;
+}
+
+.sign-up div{
+    display:flex;
+    flex-direction:column;
+    gap:5px;
+    color:white;
+}
+
+.sign-up button{
+    border: 2px solid white
+}
+
+.sign{
+    color:#E5E7EB;
+    font-size: 14px;
+}
+
+.footer{
+    display:flex;
+    color:#E5E7EB;
+    background-color:#1F2937;
+    justify-content:center;
+    align-items:center;
+    padding:50px 0px
+}
